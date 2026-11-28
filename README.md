@@ -41,6 +41,7 @@ All projects are **personal portfolio builds on synthetic data** that demonstrat
 
 | Project | What it does | Stack | What it demonstrates |
 |---|---|---|---|
+| [healthcare-claims-lakehouse](https://github.com/alidataengineer1/healthcare-claims-lakehouse) | Healthcare claims lakehouse: 3-load medallion pipeline, SCD2 members + providers, DQ gates, trained denial-prediction model | PySpark · Delta Lake · Airflow · Snowflake | Watermark incremental loads, SCD Type 2 on two dimensions, 13-check DQ gate, leakage-safe ML features, time-split model validation (ROC-AUC 0.671) — **Daily Build Series, Day 3** |
 | [smart-grid-consumption-lakehouse](https://github.com/alidataengineer1/smart-grid-consumption-lakehouse) | Smart-meter consumption lakehouse: incremental loads, SCD2 meters, ML load-forecast features | PySpark · Delta Lake · Airflow · Snowflake | Watermark incremental loads, SCD Type 2, date partitioning, streaming simulation, ML feature pipeline — **Daily Build Series, Day 2** |
 | [toronto-transit-delay-lakehouse](https://github.com/alidataengineer1/toronto-transit-delay-lakehouse) | Toronto transit delay analytics: synthetic delay events through Bronze → Silver → Gold | PySpark · Delta Lake | Medallion pipeline, data-quality checks, peak-hour aggregation — **Daily Build Series, Day 1** |
 | [sentinelpay-real-time-fraud-lakehouse](https://github.com/alidataengineer1/sentinelpay-real-time-fraud-lakehouse) | Real-time payment fraud lakehouse with streaming ingestion and fraud signals | Databricks · Structured Streaming · Delta Lake · Unity Catalog | Streaming pipelines, Auto Loader, CI/CD across DEV/PROD |
@@ -62,6 +63,7 @@ One new project **every day**, published here and on LinkedIn, until I'm hired. 
 |---|---|---|
 | 1 | [toronto-transit-delay-lakehouse](https://github.com/alidataengineer1/toronto-transit-delay-lakehouse) | PySpark + Delta Lake medallion pipeline with data-quality gates |
 | 2 | [smart-grid-consumption-lakehouse](https://github.com/alidataengineer1/smart-grid-consumption-lakehouse) | Incremental loads (watermark) + SCD Type 2 + partitioning + ML feature pipeline |
+| 3 | [healthcare-claims-lakehouse](https://github.com/alidataengineer1/healthcare-claims-lakehouse) | Three loads + SCD Type 2 on two dimensions + trained denial-prediction model (ROC-AUC 0.671) |
 
 ## 🤝 Work with me
 
